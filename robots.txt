@@ -1,1 +1,1 @@
-Sitemap: https://elworks20240911-design.github.io/moriguchi-denki/sitemap.xml
+Sitemap: https://elworks20240911-design.github.io/sitemap.xml
